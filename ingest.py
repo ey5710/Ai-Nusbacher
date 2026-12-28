@@ -5,6 +5,8 @@ from langchain_community.document_loaders import PyMuPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
+import truststore
+truststore.inject_into_ssl()
 
 load_dotenv()
 
